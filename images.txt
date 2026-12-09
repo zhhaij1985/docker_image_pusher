@@ -5,4 +5,4 @@ xhofe/alist:latest
 #支持指定架构
 --platform=linux/arm64 xiaoyaliu/alist
 stirlingtools/stirling-pdf:2.14.2
-akiralereal/iptv:5.14.0
+akiralereal/iptv:5.14
