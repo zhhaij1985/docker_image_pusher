@@ -1,1 +1,1 @@
-akiralereal/iptv:v5.17.0
+akiralereal/iptv:latest
