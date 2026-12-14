@@ -1,1 +1,1 @@
-akiralereal/iptv:latest
+--platform=linux/amd64 akiralereal/iptv:5.17.0
